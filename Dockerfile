@@ -1,4 +1,4 @@
-FROM quay.io/bootc-devel/fedora-bootc-45-minimal@sha256:17cd75d8faeccbc72c96ec859f6d3954b2d350cbe2e94debfe413f226d9a8443
+FROM quay.io/bootc-devel/fedora-bootc-45-minimal@sha256:71a86902a2dcc9dd9de226c1d976f06a5473712b4c13fa3a4cb90fb948c5bc44
 #
 # empty space for easier rebasing
 #
